@@ -18,7 +18,7 @@ class Solution(object):
                 if len(b1)>0:
                     b1.pop()
             else:
-                b1.append(s[j])
+                b1.append(t[j])
         c="".join(a1)
         d="".join(b1)
         if c==d:
