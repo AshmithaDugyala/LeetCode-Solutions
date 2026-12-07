@@ -14,7 +14,7 @@ class Solution(object):
                 a1.append(s[i])
         b1=[]
         for j in range(len(t)):
-            if s[j]=="#":
+            if t[j]=="#":
                 if len(b1)>0:
                     b1.pop()
             else:
