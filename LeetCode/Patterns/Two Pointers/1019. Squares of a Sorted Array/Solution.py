@@ -5,7 +5,7 @@ class Solution(object):
         :rtype: List[int]
         """
         c=[]
-        for i in range(len(nums)):
-            c.append(nums[i]*nums[i])
+        for i in nums:
+            c.append(i*i)
         c.sort()
-        return c   
+        return c  
