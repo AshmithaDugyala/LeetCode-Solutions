@@ -294,7 +294,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [x] [Evaluate Reverse Polish Notation](./Python/Medium/150. Evaluate Reverse Polish Notation/)
 - [ ] Basic Calculator
 - [ ] Basic Calculator II
-- [x] [Backspace String Compare](./Python/Easy/844. Backspace String Compare/)
+- [x] [Backspace String Compare](./Python/Easy/874. Backspace String Compare/)
 - [x] [Baseball Game](./Python/Easy/682. Baseball Game/)
 - [x] [Longest Valid Parentheses](./Python/Hard/32. Longest Valid Parentheses/)
 - [x] [Valid Parentheses](./Python/Easy/20. Valid Parentheses/)
