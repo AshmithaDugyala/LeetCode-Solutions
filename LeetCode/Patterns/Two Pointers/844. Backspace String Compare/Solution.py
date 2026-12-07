@@ -7,14 +7,16 @@ class Solution(object):
         """
         a1=[]
         for i in range(len(s)):
-            if s[i]=="#"and len(a1)>0:
-                a1.pop()
+            if s[i]=="#":
+                if len(a1)>0:
+                    a1.pop()
             else:
                 a1.append(s[i])
         b1=[]
         for j in range(len(t)):
-            if s[j]=="#"len(b1)>0:
-                b1.pop()
+            if t[j]=="#":
+                if len(b1)>0:
+                    b1.pop()
             else:
                 b1.append(s[j])
         c="".join(a1)
