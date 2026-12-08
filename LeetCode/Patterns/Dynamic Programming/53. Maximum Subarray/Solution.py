@@ -1,0 +1,11 @@
+class Solution(object):
+    def maxSubArray(self, nums):
+        maxx=0
+        a=0
+
+        for i in range(len(nums)):
+            a+=nums[i]
+            if a<0:
+                a=0
+            maxx=max(maxx,a)
+        return maxx
