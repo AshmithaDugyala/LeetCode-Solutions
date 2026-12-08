@@ -6,8 +6,8 @@ class Solution(object):
             return nums[0]
         for i in range(len(nums)):
             a+=nums[i]
-            if a<0:
-                maxx=max(maxx,a)
-                a=0
             maxx=max(maxx,a)
+            if a<0:
+                a=0
+            
         return maxx
