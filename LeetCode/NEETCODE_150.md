@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 37 / 150 (24.7%)
+- **Completed:** 38 / 150 (25.3%)
 
 ---
 
@@ -151,7 +151,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] Regular Expression Matching
 
 ### 📂 Greedy
-- [ ] Maximum Subarray
+- [x] [Maximum Subarray](./C/Medium/53. Maximum Subarray/)
 - [x] [Jump Game](./Python/Medium/55. Jump Game/)
 - [x] [Jump Game II](./Python/Medium/45. Jump Game II/)
 - [ ] Gas Station
