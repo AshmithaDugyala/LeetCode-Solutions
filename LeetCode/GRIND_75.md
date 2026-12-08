@@ -14,7 +14,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [x] [Best Time to Buy and Sell Stock](./Python/Easy/121. Best Time to Buy and Sell Stock/)
 - [x] [Contains Duplicate](./Python/Easy/217. Contains Duplicate/)
 - [x] [Product of Array Except Self](./Python/Medium/238. Product of Array Except Self/)
-- [x] [Maximum Subarray](./Python/Medium/53. Maximum Subarray/)
+- [x] [Maximum Subarray](./C/Medium/53. Maximum Subarray/)
 - [ ] Maximum Product Subarray
 - [ ] Find Minimum in Rotated Sorted Array
 - [ ] Search in Rotated Sorted Array
