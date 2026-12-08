@@ -1,4 +1,3 @@
-
 class Solution(object):
     def maxSubArray(self, nums):
         maxx = nums[0]

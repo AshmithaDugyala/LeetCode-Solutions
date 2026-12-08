@@ -8,8 +8,8 @@
 Array, Divide and Conquer, Dynamic Programming
 
 ### 🚀 Performance
-- **Runtime:** 77 ms
-- **Memory:** 21 MB
+- **Runtime:** 62 ms
+- **Memory:** 21.1 MB
 
 ---
 
