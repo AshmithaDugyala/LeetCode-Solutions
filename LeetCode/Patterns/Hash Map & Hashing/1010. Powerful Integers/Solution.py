@@ -15,9 +15,7 @@ class Solution(object):
                 if c<=bound and c not in l:
                     l.append(c)
                 j+=1
-                if y==1:
-                    break
+                
             i+=1
-            if x==1:
-                break
+            
         return sorted(l)
