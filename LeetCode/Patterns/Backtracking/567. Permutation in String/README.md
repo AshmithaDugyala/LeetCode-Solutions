@@ -8,8 +8,8 @@
 Hash Table, Two Pointers, String, Sliding Window
 
 ### 🚀 Performance
-- **Runtime:** 14 ms
-- **Memory:** 12.7 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
