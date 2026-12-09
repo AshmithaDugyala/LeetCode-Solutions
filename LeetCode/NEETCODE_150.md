@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 41 / 150 (27.3%)
+- **Completed:** 42 / 150 (28.0%)
 
 ---
 
@@ -13,7 +13,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [x] [Contains Duplicate](./Python/Easy/217. Contains Duplicate/)
 - [x] [Valid Anagram](./Python/Easy/242. Valid Anagram/)
 - [x] [Two Sum](./Python/Easy/1. Two Sum/)
-- [ ] Group Anagrams
+- [x] [Group Anagrams](./C/Medium/49. Group Anagrams/)
 - [ ] Top K Frequent Elements
 - [x] [Product of Array Except Self](./Python/Medium/238. Product of Array Except Self/)
 - [x] [Valid Sudoku](./C/Medium/36. Valid Sudoku/)
