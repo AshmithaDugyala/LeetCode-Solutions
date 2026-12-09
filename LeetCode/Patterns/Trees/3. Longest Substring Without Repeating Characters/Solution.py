@@ -20,5 +20,5 @@ class Solution:
                 seen.remove(s[left])
                 left+=1
             seen.add(s[right])
-            longest = max(longest, right-left+1)
+            longest = max(longest,len(seen))
         return longest
