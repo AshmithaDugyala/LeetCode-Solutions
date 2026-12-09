@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 46 / 238 (19.3%)
+- **Completed:** 47 / 238 (19.7%)
 
 ---
 
@@ -234,7 +234,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Group Anagrams
 - [ ] First Unique Character
 - [ ] Longest Palindrome
-- [ ] Sort Characters by Frequency
+- [x] [Sort Characters by Frequency](./Python/Medium/Sort Characters By Frequency/)
 - [ ] Isomorphic Strings
 - [ ] Reconstruct Original Digits from English
 - [ ] Sort Vowels in a String
