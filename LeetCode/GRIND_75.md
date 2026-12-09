@@ -77,7 +77,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [x] [Longest Repeating Character Replacement](./Python/Medium/424. Longest Repeating Character Replacement/)
 - [ ] Minimum Window Substring
 - [x] [Valid Anagram](./Python/Easy/242. Valid Anagram/)
-- [x] [Group Anagrams](./C/Medium/49. Group Anagrams/)
+- [x] [Group Anagrams](./Python/Medium/49. Group Anagrams/)
 - [x] [Valid Parentheses](./Python/Easy/20. Valid Parentheses/)
 - [x] [Valid Palindrome](./Python/Easy/125. Valid Palindrome/)
 - [ ] Longest Palindromic Substring

@@ -2,14 +2,14 @@
 
 🔗 [Problem Link](https://leetcode.com/problems/group-anagrams/)
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-C-blue)
+![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
 ### 💡 Tags
 Array, Hash Table, String, Sorting
 
 ### 🚀 Performance
-- **Runtime:** 979 ms
-- **Memory:** 250 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
