@@ -2,14 +2,14 @@
 
 🔗 [Problem Link](https://leetcode.com/problems/merge-intervals/)
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-C-blue)
+![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
 ### 💡 Tags
 Array, Sorting, Quicksort
 
 ### 🚀 Performance
-- **Runtime:** 4 ms
-- **Memory:** 18.9 MB
+- **Runtime:** 12 ms
+- **Memory:** 15.9 MB
 
 ---
 

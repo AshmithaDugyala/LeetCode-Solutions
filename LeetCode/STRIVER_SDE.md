@@ -17,7 +17,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [x] [Sort Colors](./Python/Medium/75. Sort Colors/)
 - [x] [Best Time to Buy and Sell Stock](./Python/Easy/121. Best Time to Buy and Sell Stock/)
 - [ ] Rotate Image
-- [x] [Merge Intervals](./C/Medium/56. Merge Intervals/)
+- [x] [Merge Intervals](./Python/Medium/56. Merge Intervals/)
 - [ ] Find the Duplicate Number
 - [x] [Trapping Rain Water](./C/Hard/42. Trapping Rain Water/)
 
