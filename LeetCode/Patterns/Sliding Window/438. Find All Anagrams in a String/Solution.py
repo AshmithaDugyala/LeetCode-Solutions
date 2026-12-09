@@ -12,7 +12,6 @@ class Solution(object):
         if a==b:
             c.append(0)
         for i in range(k,len(s)):
-            print(i)
             b[ord(s[i-k])-ord('a')]-=1
             b[ord(s[i])-ord('a')]+=1
             if a==b:
