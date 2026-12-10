@@ -21,7 +21,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 ### 📂 Module  1.2: Insertion, Deletion & Posit
 - [x] [Remove Nth Node From End of List](./Python/Medium/19. Remove Nth Node From End of List/)
 - [ ] Rotate List
-- [x] [Reverse Linked List II](./Python/Medium/Reverse Linked List II/)
+- [x] [Reverse Linked List II](./Python/Medium/92. Reverse Linked List II/)
 - [ ] Odd Even Linked List
 - [ ] Merge In Between Linked Lists
 - [ ] Swapping Nodes in a Linked List
