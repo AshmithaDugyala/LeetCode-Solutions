@@ -12,7 +12,7 @@ class Solution(object):
         :rtype: Optional[ListNode]
         """
         l=head
-        for i in range(1,left):
+        for i in range(0,left):
             l=l.next
         r=head
         for i in range(1,right):
