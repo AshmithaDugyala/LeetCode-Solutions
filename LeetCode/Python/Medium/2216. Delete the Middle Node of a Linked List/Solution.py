@@ -11,8 +11,8 @@ class Solution(object):
         """
         c=0
         temp=head
-        #if head.next is None:
-           # return None
+        if head.next is None:
+            return None
         while temp:
             c+=1
             temp=temp.next
