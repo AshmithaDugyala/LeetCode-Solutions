@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 50 / 238 (21.0%)
+- **Completed:** 51 / 238 (21.4%)
 
 ---
 
@@ -284,7 +284,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [x] [Remove Duplicates from Sorted List](./Python/Easy/83. Remove Duplicates from Sorted List/)
 - [x] [Remove Linked List Elements](./Python/Easy/203. Remove Linked List Elements/)
 - [x] [Merge Two Sorted Lists](./Python/Easy/21. Merge Two Sorted Lists/)
-- [ ] Rotate List
+- [x] [Rotate List](./C/Medium/61. Rotate List/)
 - [x] [Add Two Numbers](./Python/Medium/2. Add Two Numbers/)
 - [x] [Convert Binary Number in a Linked List to Integer](./Python/Easy/1411. Convert Binary Number in a Linked List to Integer/)
 - [ ] Design HashSet
