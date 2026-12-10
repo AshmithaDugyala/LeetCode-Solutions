@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 49 / 238 (20.6%)
+- **Completed:** 50 / 238 (21.0%)
 
 ---
 
@@ -276,7 +276,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [x] [Middle of the Linked List](./Python/Easy/908. Middle of the Linked List/)
 - [x] [Reverse Linked List](./Python/Easy/206. Reverse Linked List/)
 - [x] [Linked List Cycle](./Python/Easy/141. Linked List Cycle/)
-- [ ] Linked List Cycle II
+- [x] [Linked List Cycle II](./Python/Medium/Linked List Cycle II/)
 - [ ] Palindrome Linked List
 - [x] [Remove Nth Node From End of List](./Python/Medium/19. Remove Nth Node From End of List/)
 - [x] [Delete Node in a Linked List](./Python/Medium/237. Delete Node in a Linked List/)
