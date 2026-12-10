@@ -2,14 +2,14 @@
 
 🔗 [Problem Link](https://leetcode.com/problems/swap-nodes-in-pairs/)
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-C-blue)
+![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
 ### 💡 Tags
 Linked List, Recursion
 
 ### 🚀 Performance
-- **Runtime:** 0 ms
-- **Memory:** 9.5 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
