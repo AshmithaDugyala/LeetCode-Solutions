@@ -10,14 +10,15 @@ class Solution(object):
         :type n: int
         :rtype: Optional[ListNode]
         """
-        dummy=ListNode(0)
-        dummy.next=head
-        fast=dummy
-        slow=dummy
-        for i in range(n+1):
-            fast=fast.next
-        while fast:
-            fast=fast.next
-            slow=slow.next
-        slow.next=slow.next.next
-        return dummy.next
+        c=0
+        temp=head
+        while temp:
+            c+=1
+            temp=temp.next
+        temp=head
+        if c==n:
+            return head.next
+        for i in range(c-n-1):
+            temp=temp.next
+        temp.next=temp.next.next
+        return head
