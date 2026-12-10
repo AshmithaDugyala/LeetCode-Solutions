@@ -14,6 +14,7 @@ class Solution(object):
         l=head
         for i in range(1,left):
             l=l.next
+            print(l)
         r=head
         for i in range(1,right):
             r=r.next
