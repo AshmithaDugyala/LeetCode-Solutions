@@ -6,9 +6,7 @@
 class Solution(object):
     def swapPairs(self, head):
         """
-        :type head: Optional[ListNode]
-        :rtype: Optional[ListNode]
-        """
+        
         if head is None:
             return None
         if head.next is None:
@@ -20,6 +18,19 @@ class Solution(object):
             curr.next.val=temp
 
             curr=curr.next.next
+        return head"""
+        if head is None or head.next is None:
+            return head
+
+        curr = head
+
+        while curr and curr.next:
+            temp = curr.val
+            curr.val = curr.next.val
+            curr.next.val = temp
+
+            curr = curr.next.next
+
         return head
         
         
