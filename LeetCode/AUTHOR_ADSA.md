@@ -42,7 +42,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 
 ### 📂 Module  1.5: Cycle, Intersection & Struc
 - [x] [Linked List Cycle](./Python/Easy/141. Linked List Cycle/)
-- [x] [Linked List Cycle II](./Python/Medium/Linked List Cycle II/)
+- [x] [Linked List Cycle II](./Python/Medium/142. Linked List Cycle II/)
 - [ ] Intersection of Two Linked Lists
 
 ### 📂 Module  1.6: Sorting, Conversion & Advan
