@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 42 / 150 (28.0%)
+- **Completed:** 43 / 150 (28.7%)
 
 ---
 
@@ -64,7 +64,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] Find the Duplicate Number
 - [ ] LRU Cache
 - [ ] Merge k Sorted Lists
-- [ ] Reverse Nodes in k-Group
+- [x] [Reverse Nodes in k-Group](./C/Hard/25. Reverse Nodes in k-Group/)
 
 ### 📂 Trees
 - [x] [Invert Binary Tree](./Python/Easy/226. Invert Binary Tree/)
