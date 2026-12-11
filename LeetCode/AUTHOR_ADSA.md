@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs Advanced DSA interview preparation list.
 
 ## Progress
-- **Completed:** 24 / 65 (36.9%)
+- **Completed:** 25 / 65 (38.5%)
 
 ---
 
@@ -29,7 +29,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 
 ### 📂 Module  1.3: Duplicate Handling & List C
 - [x] [Remove Duplicates from Sorted List](./Python/Easy/83. Remove Duplicates from Sorted List/)
-- [ ] Remove Duplicates from Sorted List II
+- [x] [Remove Duplicates from Sorted List II](./Python/Medium/Remove Duplicates from Sorted List II/)
 - [ ] Remove Nodes From Linked List
 - [ ] Merge Nodes in Between Zeros
 - [ ] Insert Greatest Common Divisors in Linked List
