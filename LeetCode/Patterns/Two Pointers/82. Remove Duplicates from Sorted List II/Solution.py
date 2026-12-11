@@ -1,14 +1,10 @@
 # Definition for singly-linked list.
-# class ListNode(object):
+# class ListNode:
 #     def __init__(self, val=0, next=None):
 #         self.val = val
 #         self.next = next
-class Solution(object):
-    def deleteDuplicates(self, head):
-        """
-        :type head: Optional[ListNode]
-        :rtype: Optional[ListNode]
-        """
+class Solution:
+    def deleteDuplicates(self, head: ListNode | None) -> ListNode | None:
         li=[]
         curr=head
         while curr:
@@ -32,6 +28,3 @@ class Solution(object):
             temp.next = ListNode(h[i])
             temp = temp.next
         return head
-
-
-      
