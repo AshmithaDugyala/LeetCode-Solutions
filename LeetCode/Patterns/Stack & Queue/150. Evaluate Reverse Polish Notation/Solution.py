@@ -1,9 +1,5 @@
-class Solution(object):
-    def evalRPN(self, tokens):
-        """
-        :type tokens: List[str]
-        :rtype: int
-        """
+class Solution:
+    def evalRPN(self, tokens: list[str]) -> int:
         stack=[]
         for i in tokens:
             if i not in "+-*/":
@@ -18,5 +14,5 @@ class Solution(object):
                 elif i=="*":
                     stack.append(a*b)
                 else:
-                    stack.append(int(float(a)/b))
+                    stack.append(int(a/b))
         return stack[-1]

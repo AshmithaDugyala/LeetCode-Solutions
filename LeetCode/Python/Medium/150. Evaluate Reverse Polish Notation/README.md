@@ -8,8 +8,8 @@
 Array, Math, Stack
 
 ### 🚀 Performance
-- **Runtime:** 6 ms
-- **Memory:** 13.6 MB
+- **Runtime:** 1 ms
+- **Memory:** 20.4 MB
 
 ---
 
