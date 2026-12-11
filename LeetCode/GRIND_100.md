@@ -52,7 +52,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [x] [Add Two Numbers](./Python/Medium/2. Add Two Numbers/)
 - [ ] Copy List with Random Pointer
 - [ ] LRU Cache
-- [x] [Sort List](./Python/Medium/Sort List/)
+- [x] [Sort List](./Python/Medium/148. Sort List/)
 - [ ] Merge k Sorted Lists
 
 ### 📂 Binary Tree & BST
