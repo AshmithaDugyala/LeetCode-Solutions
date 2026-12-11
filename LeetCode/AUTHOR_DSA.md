@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 53 / 238 (22.3%)
+- **Completed:** 55 / 238 (23.1%)
 
 ---
 
@@ -241,7 +241,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] GCD of Strings
 - [ ] Validate IP Address
 - [ ] Largest Number
-- [ ] Decode String
+- [x] [Decode String](./Python/Medium/Decode String/)
 - [ ] Maximum Product of Word Lengths
 - [ ] Flip Bit
 - [ ] Maximum Number of Balloons
@@ -298,7 +298,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [x] [Baseball Game](./Python/Easy/682. Baseball Game/)
 - [x] [Longest Valid Parentheses](./Python/Hard/32. Longest Valid Parentheses/)
 - [x] [Valid Parentheses](./Python/Easy/20. Valid Parentheses/)
-- [ ] Decode String
+- [x] [Decode String](./Python/Medium/Decode String/)
 - [ ] 132 Pattern
 - [x] [Next Greater Element I](./Python/Easy/496. Next Greater Element I/)
 - [ ] Next Greater Element II
