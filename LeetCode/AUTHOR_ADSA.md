@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs Advanced DSA interview preparation list.
 
 ## Progress
-- **Completed:** 25 / 65 (38.5%)
+- **Completed:** 26 / 65 (40.0%)
 
 ---
 
@@ -22,7 +22,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 - [x] [Remove Nth Node From End of List](./Python/Medium/19. Remove Nth Node From End of List/)
 - [x] [Rotate List](./Python/Medium/61. Rotate List/)
 - [x] [Reverse Linked List II](./Python/Medium/92. Reverse Linked List II/)
-- [ ] Odd Even Linked List
+- [x] [Odd Even Linked List](./Python/Medium/Odd Even Linked List/)
 - [ ] Merge In Between Linked Lists
 - [ ] Swapping Nodes in a Linked List
 - [x] [Delete the Middle Node of a Linked List](./Python/Medium/2216. Delete the Middle Node of a Linked List/)
