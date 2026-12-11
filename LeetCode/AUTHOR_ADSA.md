@@ -84,7 +84,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 
 ### 📂 Module  2.4: Expression Evaluation & Par
 - [x] [Evaluate Reverse Polish Notation](./Python/Medium/150. Evaluate Reverse Polish Notation/)
-- [x] [Basic Calculator](./Python/Hard/Basic Calculator/)
+- [x] [Basic Calculator](./Python/Hard/224. Basic Calculator/)
 - [ ] Basic Calculator II
 - [ ] Clumsy Factorial
 - [x] [Decode String](./Python/Medium/394. Decode String/)
