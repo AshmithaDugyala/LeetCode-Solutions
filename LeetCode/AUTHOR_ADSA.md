@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs Advanced DSA interview preparation list.
 
 ## Progress
-- **Completed:** 26 / 65 (40.0%)
+- **Completed:** 27 / 65 (41.5%)
 
 ---
 
@@ -46,7 +46,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 - [ ] Intersection of Two Linked Lists
 
 ### 📂 Module  1.6: Sorting, Conversion & Advan
-- [ ] Sort List
+- [x] [Sort List](./Python/Medium/Sort List/)
 - [ ] Convert Sorted List to Binary Search Tree
 - [ ] Merge k Sorted Lists
 
