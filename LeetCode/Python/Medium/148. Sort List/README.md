@@ -8,7 +8,7 @@
 Linked List, Two Pointers, Divide and Conquer, Sorting, Merge Sort
 
 ### 🚀 Performance
-- **Runtime:** 253 ms
+- **Runtime:** 184 ms
 - **Memory:** 40.5 MB
 
 ---
