@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs Advanced DSA interview preparation list.
 
 ## Progress
-- **Completed:** 23 / 65 (35.4%)
+- **Completed:** 24 / 65 (36.9%)
 
 ---
 
@@ -84,7 +84,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 
 ### 📂 Module  2.4: Expression Evaluation & Par
 - [x] [Evaluate Reverse Polish Notation](./Python/Medium/150. Evaluate Reverse Polish Notation/)
-- [ ] Basic Calculator
+- [x] [Basic Calculator](./Python/Hard/Basic Calculator/)
 - [ ] Basic Calculator II
 - [ ] Clumsy Factorial
 - [x] [Decode String](./Python/Medium/394. Decode String/)
