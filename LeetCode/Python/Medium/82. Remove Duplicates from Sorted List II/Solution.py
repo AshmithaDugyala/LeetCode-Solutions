@@ -1,3 +1,4 @@
+
 # Definition for singly-linked list.
 # class ListNode:
 #     def __init__(self, val=0, next=None):
@@ -5,26 +6,28 @@
 #         self.next = next
 class Solution:
     def deleteDuplicates(self, head: ListNode | None) -> ListNode | None:
-        li=[]
+        l1=[]
         curr=head
         while curr:
-            li.append(curr.val)
-            curr = curr.next
-        dici = {}
-        for i in li:
-            if i in dici:
-                dici[i]+=1
+            l1.append(curr.val)
+            curr=curr.next
+        d={}
+        for i in l1:
+            if i not in d:
+                d[i]=1
             else:
-                dici[i]=1
-        h=[]
-        for key,values in dici.items():
+                d[i]+=1
+        a=[]
+        for key,values in d.items():
             if values==1:
-                h.append(key)
-        if not h:
+                a.append(key)
+        if not a:
             return None
-        head = ListNode(h[0])
-        temp = head
-        for i in range(1,len(h)):
-            temp.next = ListNode(h[i])
-            temp = temp.next
+        head=ListNode(a[0])
+        temp=head
+        for i in range(1,len(a)):
+            temp.next=ListNode(a[i])
+            temp=temp.next
         return head
+
+            
