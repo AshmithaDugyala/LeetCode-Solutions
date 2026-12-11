@@ -8,7 +8,7 @@
 Linked List
 
 ### 🚀 Performance
-- **Runtime:** 49 ms
+- **Runtime:** 0 ms
 - **Memory:** 21.1 MB
 
 ---
