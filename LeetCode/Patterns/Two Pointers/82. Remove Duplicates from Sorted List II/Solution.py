@@ -24,6 +24,8 @@ class Solution(object):
         for key,values in dici.items():
             if values==1:
                 h.append(key)
+        if not h:
+            return None
         head = ListNode(h[0])
         temp = head
         for i in range(1,len(h)):
