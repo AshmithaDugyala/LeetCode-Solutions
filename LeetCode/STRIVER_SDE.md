@@ -3,7 +3,7 @@
 Track your progress on the Striver's SDE Sheet top interview problems.
 
 ## Progress
-- **Completed:** 32 / 76 (42.1%)
+- **Completed:** 33 / 76 (43.4%)
 
 ---
 
@@ -63,7 +63,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 
 ### 📂 Stack & Queue
 - [x] [Valid Parentheses](./Python/Easy/20. Valid Parentheses/)
-- [ ] Next Greater Element I
+- [x] [Next Greater Element I](./Python/Easy/Next Greater Element I/)
 - [ ] Next Greater Element II
 - [ ] Largest Rectangle in Histogram
 - [ ] Sliding Window Maximum

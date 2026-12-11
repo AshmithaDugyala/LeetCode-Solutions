@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 51 / 238 (21.4%)
+- **Completed:** 53 / 238 (22.3%)
 
 ---
 
@@ -131,7 +131,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [x] [3Sum](./Python/Medium/15. 3Sum/)
 - [ ] Kth Largest Element in an Array
 - [ ] Find the Duplicate Number
-- [ ] Next Greater Element I
+- [x] [Next Greater Element I](./Python/Easy/Next Greater Element I/)
 - [ ] Three Elements to Maximize Expression
 - [ ] K Multiplications
 - [ ] Multiply and Find Array Value
@@ -300,7 +300,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [x] [Valid Parentheses](./Python/Easy/20. Valid Parentheses/)
 - [ ] Decode String
 - [ ] 132 Pattern
-- [ ] Next Greater Element I
+- [x] [Next Greater Element I](./Python/Easy/Next Greater Element I/)
 - [ ] Next Greater Element II
 - [ ] Design Browser History
 - [ ] Clumsy Factorial
