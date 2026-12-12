@@ -129,7 +129,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 ### 📂 MODULE  3.9: ADVANCED ARRAY QUESTIONS Co
 - [x] [Container With Most Water](./Python/Medium/11. Container With Most Water/)
 - [x] [3Sum](./Python/Medium/15. 3Sum/)
-- [x] [Kth Largest Element in an Array](./Python/Medium/Kth Largest Element in an Array/)
+- [x] [Kth Largest Element in an Array](./Python/Medium/215. Kth Largest Element in an Array/)
 - [ ] Find the Duplicate Number
 - [x] [Next Greater Element I](./Python/Easy/496. Next Greater Element I/)
 - [ ] Three Elements to Maximize Expression

@@ -92,7 +92,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] Kth Largest Element in a Stream
 - [x] [Last Stone Weight](./Python/Easy/1127. Last Stone Weight/)
 - [ ] K Closest Points to Origin
-- [x] [Kth Largest Element in an Array](./Python/Medium/Kth Largest Element in an Array/)
+- [x] [Kth Largest Element in an Array](./Python/Medium/215. Kth Largest Element in an Array/)
 - [ ] Task Scheduler
 - [ ] Design Twitter
 - [ ] Find Median from Data Stream
