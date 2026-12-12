@@ -3,7 +3,7 @@
 Track your progress on the Grind 100 coding interview preparation list.
 
 ## Progress
-- **Completed:** 38 / 100 (38.0%)
+- **Completed:** 39 / 100 (39.0%)
 
 ---
 
@@ -111,7 +111,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [x] [Daily Temperatures](./Python/Medium/739. Daily Temperatures/)
 - [ ] Top K Frequent Elements
 - [ ] Find Median from Data Stream
-- [ ] Kth Largest Element in an Array
+- [x] [Kth Largest Element in an Array](./Python/Medium/Kth Largest Element in an Array/)
 - [ ] Task Scheduler
 
 ---
