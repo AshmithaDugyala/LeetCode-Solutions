@@ -2,14 +2,14 @@
 
 🔗 [Problem Link](https://leetcode.com/problems/longest-palindromic-substring/)
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Python-blue)
+![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-C-blue)
 
 ### 💡 Tags
 Two Pointers, String, Dynamic Programming, Manacher
 
 ### 🚀 Performance
-- **Runtime:** 9982 ms
-- **Memory:** 12.5 MB
+- **Runtime:** 8 ms
+- **Memory:** 8.2 MB
 
 ---
 
