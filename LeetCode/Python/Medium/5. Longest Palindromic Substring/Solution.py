@@ -1,5 +1,5 @@
-class Solution(object):
-    def longestPalindrome(self, s):
+class Solution:
+    def longestPalindrome(self, s: str) -> str:
         a=""
         for i in range(len(s)):
             temp=""
@@ -9,6 +9,4 @@ class Solution(object):
                         if len(temp)>len(a):
                             a=temp
         return a
-                    
-            
-        
+                 
