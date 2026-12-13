@@ -8,8 +8,8 @@
 Array, Two Pointers, Sorting, Quicksort, Bubble Sort
 
 ### 🚀 Performance
-- **Runtime:** 2 ms
-- **Memory:** 12.2 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
