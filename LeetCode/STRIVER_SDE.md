@@ -49,7 +49,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 ### 📂 Greedy & Backtracking
 - [x] [Combination Sum](./C/Medium/39. Combination Sum/)
 - [ ] Combination Sum II
-- [x] [Palindrome Partitioning](./Python/Medium/Palindrome Partitioning/)
+- [x] [Palindrome Partitioning](./Python/Medium/131. Palindrome Partitioning/)
 - [x] [Permutations](./C/Medium/46. Permutations/)
 - [ ] N-Queens
 - [ ] Sudoku Solver
