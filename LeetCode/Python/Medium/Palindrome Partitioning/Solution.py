@@ -10,7 +10,7 @@ class Solution(object):
         c=[]
         for i in s:
             c.append(i)
-        sol=c
+        sol=[c]
         a=[]
         b=s[0]
         ans=""
@@ -22,6 +22,7 @@ class Solution(object):
                     sol=c,a
             else:
                 b=i
+                
                 a.append(i)
         return sol
 
