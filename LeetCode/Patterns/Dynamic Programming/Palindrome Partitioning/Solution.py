@@ -10,6 +10,7 @@ class Solution(object):
         c=[]
         for i in s:
             c.append(i)
+        
         a=[]
         b=s[0]
         ans=""
