@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 44 / 150 (29.3%)
+- **Completed:** 45 / 150 (30.0%)
 
 ---
 
@@ -104,7 +104,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] Subsets II
 - [ ] Combination Sum II
 - [ ] Word Search
-- [ ] Palindrome Partitioning
+- [x] [Palindrome Partitioning](./Python/Medium/Palindrome Partitioning/)
 - [ ] Letter Combinations of a Phone Number
 - [ ] N-Queens
 
