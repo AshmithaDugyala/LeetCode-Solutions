@@ -19,11 +19,12 @@ class Solution(object):
                 ans+=i
                 if len(ans)>1:
                     a.append(ans)
+                    ans=""
                     sol=c,a
             else:
                 b=i
-                
-                a.append(i)
+                ans+=i
+                a.append(ans)
         return sol
 
     

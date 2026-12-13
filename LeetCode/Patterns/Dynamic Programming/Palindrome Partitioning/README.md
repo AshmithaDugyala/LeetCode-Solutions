@@ -1,6 +1,6 @@
 # 📝 Palindrome Partitioning (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/palindrome-partitioning/)
+🔗 [Problem Link](https://leetcode.com/problems/palindrome-partitioning)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
