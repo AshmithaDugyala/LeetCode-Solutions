@@ -104,7 +104,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] Subsets II
 - [ ] Combination Sum II
 - [ ] Word Search
-- [x] [Palindrome Partitioning](./Python/Medium/Palindrome Partitioning/)
+- [x] [Palindrome Partitioning](./Python/Medium/131. Palindrome Partitioning/)
 - [ ] Letter Combinations of a Phone Number
 - [ ] N-Queens
 
