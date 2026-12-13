@@ -37,7 +37,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [x] [Decode String](./Python/Medium/394. Decode String/)
 - [x] [Valid Palindrome](./Python/Easy/125. Valid Palindrome/)
 - [x] [Longest Palindromic Substring](./Python/Medium/5. Longest Palindromic Substring/)
-- [x] [Palindromic Substrings](./Python/Medium/Palindromic Substrings/)
+- [x] [Palindromic Substrings](./Python/Medium/647. Palindromic Substrings/)
 - [ ] Regular Expression Matching
 - [ ] Letter Combinations of a Phone Number
 

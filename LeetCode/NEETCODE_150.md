@@ -129,7 +129,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] House Robber
 - [ ] House Robber II
 - [x] [Longest Palindromic Substring](./Python/Medium/5. Longest Palindromic Substring/)
-- [x] [Palindromic Substrings](./Python/Medium/Palindromic Substrings/)
+- [x] [Palindromic Substrings](./Python/Medium/647. Palindromic Substrings/)
 - [ ] Decode Ways
 - [ ] Coin Change
 - [ ] Maximum Product Subarray
