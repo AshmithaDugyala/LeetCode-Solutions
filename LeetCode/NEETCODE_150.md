@@ -128,7 +128,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] Min Cost Climbing Stairs
 - [ ] House Robber
 - [ ] House Robber II
-- [x] [Longest Palindromic Substring](./C/Medium/5. Longest Palindromic Substring/)
+- [x] [Longest Palindromic Substring](./Python/Medium/5. Longest Palindromic Substring/)
 - [ ] Palindromic Substrings
 - [ ] Decode Ways
 - [ ] Coin Change

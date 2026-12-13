@@ -80,7 +80,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [x] [Group Anagrams](./Python/Medium/49. Group Anagrams/)
 - [x] [Valid Parentheses](./Python/Easy/20. Valid Parentheses/)
 - [x] [Valid Palindrome](./Python/Easy/125. Valid Palindrome/)
-- [x] [Longest Palindromic Substring](./C/Medium/5. Longest Palindromic Substring/)
+- [x] [Longest Palindromic Substring](./Python/Medium/5. Longest Palindromic Substring/)
 - [ ] Palindromic Substrings
 - [ ] Encode and Decode Strings
 
