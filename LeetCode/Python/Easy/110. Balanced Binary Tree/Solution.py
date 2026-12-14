@@ -4,18 +4,22 @@
 #         self.val = val
 #         self.left = left
 #         self.right = right
-class Solution(object):
+class Solution:
     def isBalanced(self, root):
-        if root is None:
-            return True
         def height(root):
             if root is None:
                 return 0
-            a = height(root.left)
-            b = height(root.right)
-            if abs(a-b) > 1:
+
+            left = height(root.left)
+            right = height(root.right)
+
+            if abs(left - right) > 1:
                 return -1
-            if a == -1 or b == -1:
+
+            if left == -1 or right == -1:
                 return -1
-            return max(a,b) + 1
-        return height(root) != -1
+
+            return max(left, right) + 1
+
+        return height(root) != -1           
+            
