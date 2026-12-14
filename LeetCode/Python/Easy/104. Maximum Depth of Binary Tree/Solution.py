@@ -7,13 +7,15 @@
 class Solution(object):
     def maxDepth(self, root):
         """
-        :type root: Optional[TreeNode]
-        :rtype: int
-        """
         if root is None:
             return 0
         if root.left is None:
             return self.maxDepth(root.right)+1
         if root.right is None:
             return self.maxDepth(root.left)+1 
-        return max(self.maxDepth(root.left),self.maxDepth(root.right))+1
+        return max(self.maxDepth(root.left),self.maxDepth(root.right))+1"""
+        if root is None:
+            return 0
+        left=self.maxDepth(root.left)
+        right=self.maxDepth(root.right)
+        return 1+max(left,right)
