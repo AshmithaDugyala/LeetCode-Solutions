@@ -18,4 +18,10 @@ class Solution(object):
         while i<len(s) and s[i].isdigit():
             num=num*10 + int(s[i])*sign
             i+=1
+        if num > 2**31 - 1:
+            return 2**31 - 1
+
+        if num < -2**31:
+            return -2**31
         return num
+        
