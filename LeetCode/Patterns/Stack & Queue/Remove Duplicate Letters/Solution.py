@@ -17,7 +17,7 @@ class Solution(object):
                 val=stack.pop()
                 d[val]-=1
                 
-                seen.remove(val)
+                seen.remove(val) 
             if i not in seen:
                 stack.append(i)
                 seen.add(i)
