@@ -13,7 +13,10 @@ class Solution(object):
             else:
                 d[i]=1
         for i in s:
-            while stack and stack[-1]>=i and d[stack[-1]]>1 an:
+            if (stack and stack[-1]==i )or i in seen:
+                d[stack[-1]]-=1
+                continue
+            while stack and stack[-1]>i and d[stack[-1]]>1:
                 val=stack.pop()
                 d[val]-=1
                 
