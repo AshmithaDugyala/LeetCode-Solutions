@@ -13,6 +13,9 @@ class Solution(object):
             else:
                 d[i]+=1
         for i in s:
+            if stack[-1]==i and i not in seen:
+                d[i]-=1
+                continue
             while stack and stack[-1]>i and d[stack[-1]]>1:
                 val=stack.pop()
                 d[val]-=1
