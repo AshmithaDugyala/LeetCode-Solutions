@@ -1,6 +1,6 @@
 # 📝 Smallest Subsequence of Distinct Characters (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/smallest-subsequence-of-distinct-characters/)
+🔗 [Problem Link](https://leetcode.com/problems/smallest-subsequence-of-distinct-characters)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
