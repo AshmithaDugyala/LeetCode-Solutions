@@ -13,7 +13,7 @@ class Solution(object):
             else:
                 d[i]+=1
         for i in s:
-            if stack and stack[-1]==i and i in seen:
+            if (stack and stack[-1]==i) or i in seen:
                 d[i]-=1
                 continue
             while stack and stack[-1]>i and d[stack[-1]]>1:
