@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 48 / 150 (32.0%)
+- **Completed:** 49 / 150 (32.7%)
 
 ---
 
@@ -69,7 +69,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 ### 📂 Trees
 - [x] [Invert Binary Tree](./Python/Easy/226. Invert Binary Tree/)
 - [x] [Maximum Depth of Binary Tree](./Python/Easy/104. Maximum Depth of Binary Tree/)
-- [ ] Diameter of Binary Tree
+- [x] [Diameter of Binary Tree](./Python/Easy/Diameter of Binary Tree/)
 - [x] [Balanced Binary Tree](./Python/Easy/110. Balanced Binary Tree/)
 - [x] [Same Tree](./Python/Easy/100. Same Tree/)
 - [ ] Subtree of Another Tree
