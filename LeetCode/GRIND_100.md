@@ -59,7 +59,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [x] [Invert Binary Tree](./Python/Easy/226. Invert Binary Tree/)
 - [x] [Symmetric Tree](./Python/Easy/101. Symmetric Tree/)
 - [x] [Maximum Depth of Binary Tree](./Python/Easy/104. Maximum Depth of Binary Tree/)
-- [x] [Diameter of Binary Tree](./Python/Easy/Diameter of Binary Tree/)
+- [x] [Diameter of Binary Tree](./Python/Easy/543. Diameter of Binary Tree/)
 - [x] [Binary Tree Inorder Traversal](./Python/Easy/94. Binary Tree Inorder Traversal/)
 - [x] [Binary Tree Level Order Traversal](./Python/Medium/102. Binary Tree Level Order Traversal/)
 - [ ] Convert Sorted Array to Binary Search Tree
