@@ -19,5 +19,5 @@ class Solution(object):
         if ans == "":
             return "0"
         return ans
-
         for i in num:
+            
