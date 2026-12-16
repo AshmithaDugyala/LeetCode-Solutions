@@ -1,23 +1,21 @@
-class Solution(object):
-    def removeKdigits(self, num, k):
-        """
-        :type num: str
-        :type k: int
-        :rtype: str
-        """
-        stack=[]
-            while stack and stack[-1]>i and k>0:
-                stack.pop()
-                k-=1
-            stack.append(i)
-        ans = ""
-        for i in stack:
-            if ans=="" and i=="0":
-                continue
-            
             ans+=i
         if ans == "":
             return "0"
         return ans
-        for i in num:
+
             
+                continue
+            if ans=="" and i=="0":
+        for i in stack:
+        ans = ""
+        while k>0:
+            stack.append(i)
+                k-=1
+                stack.pop()
+            while stack and stack[-1]>i and k>0:
+        for i in num:
+        stack=[]
+        :rtype: str
+        """
+            stack.pop()
+            k-=1
