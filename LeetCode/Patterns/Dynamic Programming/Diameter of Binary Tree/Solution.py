@@ -13,7 +13,7 @@ class Solution(object):
         if root is None:
             return 0
         if root.left is None or root.right is None:
-            return 1
+            return 0
         l=self.diameterOfBinaryTree(root.left)
         r=self.diameterOfBinaryTree(root.right)
         return 1+max(l,r)
