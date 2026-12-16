@@ -11,6 +11,9 @@ class Solution(object):
                 stack.pop()
                 k-=1
             stack.append(i)
+        while k>0:
+            stack.pop()
+            k-=1
         ans = ""
         for i in stack:
             if ans=="" and i=="0":
