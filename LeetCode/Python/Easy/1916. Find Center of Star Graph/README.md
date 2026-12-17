@@ -8,8 +8,8 @@
 Graph Theory
 
 ### 🚀 Performance
-- **Runtime:** 0 ms
-- **Memory:** 33.3 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
