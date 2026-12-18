@@ -68,7 +68,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [ ] Largest Rectangle in Histogram
 - [ ] Sliding Window Maximum
 - [x] [Min Stack](./Python/Medium/155. Min Stack/)
-- [x] [Rotting Oranges](./Python/Medium/Rotting Oranges/)
+- [x] [Rotting Oranges](./Python/Medium/1036. Rotting Oranges/)
 - [x] [Daily Temperatures](./Python/Medium/739. Daily Temperatures/)
 
 ### 📂 Binary Tree & BST

@@ -114,7 +114,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [x] [Max Area of Island](./Python/Medium/695. Max Area of Island/)
 - [ ] Pacific Atlantic Water Flow
 - [ ] Surrounded Regions
-- [x] [Rotting Oranges](./Python/Medium/Rotting Oranges/)
+- [x] [Rotting Oranges](./Python/Medium/1036. Rotting Oranges/)
 - [ ] Walls and Gates
 - [ ] Course Schedule
 - [ ] Course Schedule II
