@@ -8,7 +8,7 @@
 Array, Matrix
 
 ### 🚀 Performance
-- **Runtime:** 42 ms
+- **Runtime:** 3 ms
 - **Memory:** 12.4 MB
 
 ---
