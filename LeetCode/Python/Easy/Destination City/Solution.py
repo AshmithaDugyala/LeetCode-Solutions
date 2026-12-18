@@ -4,5 +4,11 @@ class Solution(object):
         :type paths: List[List[str]]
         :rtype: str
         """
-        n=len(paths)
-        return paths[n-1][1]
+        starting =[]
+        destination = []
+        for path in paths:
+            starting.append(path[0])
+            destination.append(path[1])
+        for i in destination:
+            if i not in starting:
+                return i
