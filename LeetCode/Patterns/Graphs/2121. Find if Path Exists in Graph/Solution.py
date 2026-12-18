@@ -15,9 +15,9 @@ class Solution(object):
             graph[edges[i][1]].append(edges[i][0])
         def BFS(start):
             q=[]
-            v=[]
-            q.append(start)
             v=set()
+            q.append(start)
+            v.add(start)
             while q:
                 data=q.pop(0)
                 print(data)
