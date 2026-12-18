@@ -17,13 +17,13 @@ class Solution(object):
             q=[]
             v=[]
             q.append(start)
-            v.append(start)
+            v=set()
             while q:
                 data=q.pop(0)
                 print(data)
                 for i in graph[data]:
                     if i not in v:
-                        v.append(i)
+                        v.add(i)
                         q.append(i)
             if destination in v:
                 return True
