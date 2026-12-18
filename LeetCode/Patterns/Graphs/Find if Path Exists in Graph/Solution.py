@@ -15,15 +15,15 @@ class Solution(object):
             graph[edges[i][1]].append(edges[i][0])
         def BFS(start):
             q=[]
-            v=[]
+            v=
             q.append(start)
-            v.app
+            v=set()
             while q:
                 data=q.pop(0)
                 print(data)
                 for i in graph[data]:
                     if i not in v:
-                        v.append(i)
+                        v.add(i)
                         q.append(i)
             if destination in v:
                 return True
