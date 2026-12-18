@@ -25,7 +25,7 @@ class Solution(object):
                     if i not in v:
                         v.append(i)
                         q.append(i)
-            if v[0]==source and v[-1]==destination:
+            if destination in v:
                 return True
             else:
                 return False
