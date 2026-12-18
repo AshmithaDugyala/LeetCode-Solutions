@@ -17,7 +17,7 @@ class Solution(object):
             q=[]
             v=[]
             q.append(start)
-            v.append(start)
+            v.app
             while q:
                 data=q.pop(0)
                 print(data)
