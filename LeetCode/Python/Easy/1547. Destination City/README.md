@@ -8,7 +8,7 @@
 Array, Hash Table, String
 
 ### 🚀 Performance
-- **Runtime:** 22 ms
+- **Runtime:** 0 ms
 - **Memory:** 12.3 MB
 
 ---
