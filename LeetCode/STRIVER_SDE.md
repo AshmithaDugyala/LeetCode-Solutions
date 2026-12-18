@@ -3,7 +3,7 @@
 Track your progress on the Striver's SDE Sheet top interview problems.
 
 ## Progress
-- **Completed:** 36 / 76 (47.4%)
+- **Completed:** 37 / 76 (48.7%)
 
 ---
 
@@ -68,7 +68,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [ ] Largest Rectangle in Histogram
 - [ ] Sliding Window Maximum
 - [x] [Min Stack](./Python/Medium/155. Min Stack/)
-- [ ] Rotting Oranges
+- [x] [Rotting Oranges](./Python/Medium/Rotting Oranges/)
 - [x] [Daily Temperatures](./Python/Medium/739. Daily Temperatures/)
 
 ### 📂 Binary Tree & BST
