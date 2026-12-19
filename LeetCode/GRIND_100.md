@@ -3,7 +3,7 @@
 Track your progress on the Grind 100 coding interview preparation list.
 
 ## Progress
-- **Completed:** 44 / 100 (44.0%)
+- **Completed:** 45 / 100 (45.0%)
 
 ---
 
@@ -53,7 +53,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [ ] Copy List with Random Pointer
 - [ ] LRU Cache
 - [x] [Sort List](./Python/Medium/148. Sort List/)
-- [ ] Merge k Sorted Lists
+- [x] [Merge k Sorted Lists](./Python/Hard/23. Merge k Sorted Lists/)
 
 ### 📂 Binary Tree & BST
 - [x] [Invert Binary Tree](./Python/Easy/226. Invert Binary Tree/)
