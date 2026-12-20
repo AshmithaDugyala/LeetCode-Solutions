@@ -4,7 +4,7 @@ class Solution(object):
         :type nums: List[int]
         :rtype: int
         """
-        maxx=-10
+        maxx=
         p=1
         for i in range(len(nums)):
             p*=nums[i]
