@@ -1,6 +1,6 @@
 class Solution(object):
     def maxSubArray(self, nums):
-        maxx = 0
+        maxx = nums[0]
         a = 0
 
         if len(nums) == 1:
