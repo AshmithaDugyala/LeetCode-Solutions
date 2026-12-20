@@ -1,10 +1,5 @@
-class Solution(object):
-    def carPooling(self, trips, capacity):
-        """
-        :type trips: List[List[int]]
-        :type capacity: int
-        :rtype: bool
-        """
+class Solution:
+    def carPooling(self, trips: list[list[int]], capacity: int) -> bool:
         a=[0]*1001
         for i in trips:
             passengers=i[0]
