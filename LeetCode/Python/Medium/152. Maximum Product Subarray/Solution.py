@@ -4,12 +4,16 @@ class Solution(object):
         :type nums: List[int]
         :rtype: int
         """
-        maxx=nums[0]
-        p=1
+        prefix=1
+        suffix=1
+        maxx=0
+        n=len(nums)
         for i in range(len(nums)):
-            p*=nums[i]
-            maxx=max(maxx,p)
-            
-            if p<0:
-                p=1
+            if prefix==0:
+                prefix=1
+            if suffix==0:
+                suffix=1
+            prefix*=nums[i]
+            suffix*=nums[n-i-1]
+            maxx=max(maxx,prefix,suffix)
         return maxx
