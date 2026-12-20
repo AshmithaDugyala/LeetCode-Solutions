@@ -1,6 +1,6 @@
 # 📝 Corporate Flight Bookings (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/corporate-flight-bookings)
+🔗 [Problem Link](https://leetcode.com/problems/corporate-flight-bookings/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
@@ -21,7 +21,7 @@ You are given an array of flight bookings  `bookings` , where  `bookings[i] = [f
 
 Return  *an array*  `answer`  *of length*  `n`  *, where*  `answer[i]`  *is the total number of seats reserved for flight*  `i` .
 
-OriginalPython **Example 1:**
+OriginalPython3 **Example 1:**
 
 ```
 Input: bookings = [[1,2,10],[2,3,20],[2,5,25]], n = 5
