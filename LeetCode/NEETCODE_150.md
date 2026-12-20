@@ -132,7 +132,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [x] [Palindromic Substrings](./Python/Medium/647. Palindromic Substrings/)
 - [ ] Decode Ways
 - [ ] Coin Change
-- [x] [Maximum Product Subarray](./Python/Medium/152. Maximum Product Subarray/)
+- [x] [Maximum Product Subarray](./Python/Medium/Maximum Product Subarray/)
 - [ ] Word Break
 - [ ] Longest Increasing Subsequence
 - [ ] Partition Equal Subset Sum
