@@ -9,11 +9,11 @@ class Solution(object):
         a=[0]*n
         for i in bookings:
             start=i[0]-1
-            end=i[1]-1
+            end=i[1]
             seats=i[2]
             a[start]+=seats
-            if end + 1<n:
-                a[end+1]-=seats
+            if end<n:
+                a[end]-=seats
         for i in range(1,n):
             a[i]+=a[i-1]
         return a
