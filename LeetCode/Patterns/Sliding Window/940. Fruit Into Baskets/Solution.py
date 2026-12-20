@@ -1,5 +1,5 @@
-class Solution(object):
-    def totalFruit(self, fruits):
+class Solution:
+    def totalFruit(self, fruits: list[int]) -> int:
         count = {}
         left = 0
         ans = 0
