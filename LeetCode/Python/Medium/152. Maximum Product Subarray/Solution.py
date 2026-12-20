@@ -6,7 +6,7 @@ class Solution(object):
         """
         prefix=1
         suffix=1
-        maxx=0
+        maxx=nums[0]
         n=len(nums)
         for i in range(len(nums)):
             if prefix==0:
