@@ -10,6 +10,6 @@ class Solution(object):
             p*=nums[i]
             maxx=max(maxx,p)
             
-            if p<0 ans:
+            if p<0 an:
                 p=1
         return maxx
