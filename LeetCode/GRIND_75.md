@@ -15,7 +15,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [x] [Contains Duplicate](./Python/Easy/217. Contains Duplicate/)
 - [x] [Product of Array Except Self](./Python/Medium/238. Product of Array Except Self/)
 - [x] [Maximum Subarray](./Python/Medium/53. Maximum Subarray/)
-- [x] [Maximum Product Subarray](./Python/Medium/152. Maximum Product Subarray/)
+- [x] [Maximum Product Subarray](./Python/Medium/Maximum Product Subarray/)
 - [ ] Find Minimum in Rotated Sorted Array
 - [ ] Search in Rotated Sorted Array
 - [x] [3Sum](./Python/Medium/15. 3Sum/)
