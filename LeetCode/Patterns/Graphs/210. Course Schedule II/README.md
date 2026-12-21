@@ -8,7 +8,7 @@
 Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort
 
 ### 🚀 Performance
-- **Runtime:** 32 ms
+- **Runtime:** 6 ms
 - **Memory:** 13.1 MB
 
 ---
