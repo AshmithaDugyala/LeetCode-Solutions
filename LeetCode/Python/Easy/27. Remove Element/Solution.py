@@ -1,10 +1,5 @@
-class Solution(object):
-    def removeElement(self, nums, val):
-        """
-        :type nums: List[int]
-        :type val: int
-        :rtype: int
-        """
+class Solution:
+    def removeElement(self, nums: list[int], val: int) -> int:
         a=[]
         for i in nums:
             if i!=val:
