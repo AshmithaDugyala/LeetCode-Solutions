@@ -5,16 +5,16 @@ class Solution(object):
         :type k: int
         :rtype: int
         """
-        i=1
-        a=nums[0]
+        i=0
+        a=0
         j=0
         maxx=0
-        while i<len(nums) and i>0 and nums[i-1]!=nums[i]:
+        while i<len(nums):
             a+=nums[i]
             if i-j+1==k:
-                maxx=max(maxx,a)
+                if len(set(nums[j:i+1])) == k:
+                    maxx=max(maxx,a)
                 a-=nums[j]
                 j+=1
             i+=1
-        i
         return maxx
