@@ -16,4 +16,5 @@ class Solution(object):
                 a-=nums[j]
                 j+=1
             i+=1
+        i
         return maxx
